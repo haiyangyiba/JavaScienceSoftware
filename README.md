@@ -15,7 +15,7 @@
 - [PDFreactor](#PDFreactor)
 - [IDRSolutions](#IDRSolutions)
 - [Stimulsoft Reports.JAVA](#stimulsoft_id)
-
+- [DynamicPDF](#dynamicpdf_id)
 
 ## 1. 商业软件安全防护
 
@@ -1001,6 +1001,39 @@ Spire.Office for Java、Spire.Doc for Java、Spire.XLS for Java、Spire.Presenta
 
 使用限制：文档水印、预览水印、IDE控制台输出警告 
 科学难度：难度不大，因为原始jar文件没有加密和混淆  
+
+### [DynamicPDF](https://www.dynamicpdf.com/)<a id="dynamicpdf_id"></a>
+1. 商业PDF组件库，主要面向 .NET，同时提供 Java 和 COM/ActiveX 版本。所有的组件依赖的jar均有官方原始，无需任何形式的修改。
+2. 核心能力是两块：一块从零生成 PDF（文本、表格、图表、条码、表单域、数字签名、加密），一块处理已有 PDF（合并、拆分、选页、填表单、盖章、加水印、抽取文本）。
+3. .NET 是主线产品，Java 是精简移植版。
+4. 相关的科学使用的结果是无水印，无过期使用限制。
+
+<table>
+    <thead>
+        <tr>
+            <th>序号</th>
+            <th>模块名称</th>
+            <th>模块介绍</th>
+        </tr>
+    </thead>
+    <tbody>
+       <tr>
+         <th>1</th>
+         <td>Stimulsoft Reports.Java</td>
+         <td>
+            <ol>
+                <li>支持多种编程语言（包含Java），Java是精简移植版</li>
+                <li>支持Swing、JSP、JSF、SpringBoot、Angular、React等多种代码的实现</li>
+                <li>支持PDF文档的各种文档和报表生成，以及多个文档的合并与内容提取</li>
+                <li>版本开发包 `《DynamicPDF_ForJava_v11_12_Win.zip》`为当前`2026年12月`最新版本</li>
+            </ol>
+         </td>
+       </tr>
+    </tbody>
+</table>
+
+使用限制：文档水印 
+科学难度：难度不大，因为本身Java语言并非为主线版本，且部分功能的使用本身就无水印  
 
 > 写在最后的话
 >
